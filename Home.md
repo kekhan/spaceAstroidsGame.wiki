@@ -19,5 +19,30 @@ The html5 setup will have the <canvas> tag and the <script> elements. The <canva
 * Create a file called index.html.
 * Inside the index.html file, write HTML skeleton code
 * Go to the body tag  and  inside the body tag, write the following two lines of HTML code
+> 
+
+
+`<!DOCTYPE html>`
+
+`<html>`
+
+`<head>`
+ 
+	`<title>Space Astroids</title>`
+
+`</head>`
+
+`<body onload ="startGame()">`
+
+	`<canvas id="canvas">`
+
+	`</canvas>`
+
+	`<audio id="music"></audio>`
+`</body>`
+
+`</html>`
+
+
 
 
